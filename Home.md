@@ -8,6 +8,11 @@ Welcome to the SHAMrOCk wiki!
 - [Sphero Driver for rOS (can be used standalone)](https://github.com/mmwise/sphero_ros/tree/groovy-devel/sphero_driver/src/sphero_driver)
 - [Sphero(ruby) and LeapMotion(JavaScript)](https://github.com/NeoCat/leap-motion-sphero)
 
+INSTRUCTIONS HOW TO RUN THE PROJECT
+In order to run the program you have to enable bluetooth and pair it with Sphero.
+Then you have to call the next command: python LeapSDK\lib\Shamrock.py (Python 2.7 required)
+You have to change the "version" variable in the Shamrock.py file depend on which Sphero version you are using (1 or 2)
+
 Ideas about how to control sphero:
 - Like a plane
 - Like jedi force
