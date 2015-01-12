@@ -22,5 +22,5 @@ You have to change the "version" variable in the Shamrock.py file depend on whic
 - Like pushing it
 
 ### Issues with new sphero : 
-- [not moving continuously](http://stackoverflow.com/questions/24301115/sphero-2-0-rollcommand-is-not-working-continuos)
-- [set heading is different](http://stackoverflow.com/questions/26498818/sphero-api-calibration)
+- [not moving continuously (solved)](http://stackoverflow.com/questions/24301115/sphero-2-0-rollcommand-is-not-working-continuos)
+- [set heading is different (solved)](http://stackoverflow.com/questions/26498818/sphero-api-calibration)
