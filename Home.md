@@ -16,11 +16,11 @@ Then you have to call the next command: python LeapSDK\lib\Shamrock.py (Python 2
 
 You have to change the "version" variable in the Shamrock.py file depend on which Sphero version you are using (1 or 2)
 
-Ideas about how to control sphero:
+### Ideas about how to control sphero:
 - Like a plane
 - Like jedi force
 - Like pushing it
 
-Issues with new sphero : 
+### Issues with new sphero : 
 - [not moving continuously](http://stackoverflow.com/questions/24301115/sphero-2-0-rollcommand-is-not-working-continuos)
 - [set heading is different](http://stackoverflow.com/questions/26498818/sphero-api-calibration)
